@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(gh auth *)",
+      "Bash(ssh-keygen -t ed25519 -C \"1121339217@qq.com\" -f ~/.ssh/id_ed25519 -N \"\" -q)",
+      "Bash(ssh *)",
+      "Bash(winget install *)",
+      "Bash(curl -sL \"https://github.com/cli/cli/releases/download/v2.67.0/gh_2.67.0_windows_amd64.zip\" -o /tmp/gh.zip)",
+      "Bash(unzip -qo /tmp/gh.zip -d /tmp/gh_extract)",
+      "Read(//tmp/**)",
+      "Bash(cp /tmp/gh_extract/gh_2.67.0_windows_amd64/bin/gh.exe /usr/local/bin/gh)",
+      "Bash(cp /tmp/gh_extract/bin/gh.exe /usr/local/bin/gh)",
+      "Bash(cp /tmp/gh_extract/bin/gh.exe /usr/bin/gh)",
+      "Bash(chmod +x /usr/bin/gh)",
+      "Bash(gh --version)",
+      "Bash(taskkill /f /im gh.exe)",
+      "Bash(curl -sL \"https://github.com/login/device/code\" -X POST -d \"client_id=5d6a7c5a5c5d5e5f\")"
+    ]
+  }
+}
